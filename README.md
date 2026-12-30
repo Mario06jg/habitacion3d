@@ -2,7 +2,7 @@
 
 Diseña tu habitación en 3D desde el navegador, sin registrarte ni instalar nada.
 
-**Abrir:** https://mariojg06.github.io/habitacion3d/
+**Abrir:** https://mario06jg.github.io/habitacion3d/
 
 - Pon tus medidas, puertas, ventanas, pilares y vigas.
 - Coloca muebles y mira la habitación de día, al atardecer o de noche.
